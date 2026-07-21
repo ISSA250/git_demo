@@ -1,4 +1,4 @@
-# Mon premier projet Git
+# Formation Git Odoo
 Apprentissage de Git pour devenir developpeur Odoo.
 Aujourd'hui j'apprends Git.
 Demain j'apprendrai Odoo
